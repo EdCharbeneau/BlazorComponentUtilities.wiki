@@ -1,6 +1,6 @@
 # My menu
 * [Home][home]
-* [Getting Started][techdocs]
+* [Getting Started][start]
 * [CssBuilder (Struct)][cssbuilder-ctor]
 
 [home]: https://github.com/EdCharbeneau/CssBuilder/wiki
