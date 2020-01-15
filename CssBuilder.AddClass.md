@@ -1,0 +1,7 @@
+### AddClass(string value)
+### AddClass(string value, bool when = true)
+### AddClass(string value, Func<bool> when = null)
+### AddClass(Func<string> value, bool when = true)
+### AddClass(Func<string> value, Func<bool> when = null)
+### AddClass(CssBuilder builder, bool when = true)
+### AddClass(CssBuilder builder, Func<bool> when = null)
