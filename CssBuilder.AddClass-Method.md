@@ -39,6 +39,8 @@ var ClassToRender = CssBuilder.Default("item-one")
 ### AddClass(Func<string> value, bool when = true)
 #### Example
 
+Using a `Func<string>` as a parameter ensures that the method is called only when a condition is met. This allows CssBuilder to easily chain something as complex as a dictionary lookup and ToString method call without throwing a key not found exception.
+
 ```csharp
 IReadOnlyDictionary<string, object> attributes = new Dictionary<string, object> { { "class", "my-custom-class-1" } };
 var ClassToRender = CssBuilder.Default("item-one")
