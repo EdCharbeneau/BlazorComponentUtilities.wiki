@@ -58,20 +58,23 @@ var ClassToRender = CssBuilder.Default("item-one")
 ```
 
 ### AddClass(CssBuilder builder, bool when = true)
+
 #### Example
+
+The CssBuilder can also accept other CssBuilder structs as parameters. This is helpful for scenarios where an entire tree of values needs to be conditional.
 
 ```csharp
 var ClassToRender = new CssBuilder("item-one")
-                .AddClass("item-two", when: hasTwo)
-                .AddClass(new CssBuilder("item-three")
-                                .AddClass("item-foo", false)
-                                .AddClass("item-sub-three"),
-                                when: hasThree)
+                .AddClass("item-two", when: false)
+                .AddClass(new CssBuilder("b-item-one")
+                                .AddClass("b-item-two", false)
+                                .AddClass("b-item-three"),
+                                when: true)
                 .AddClass("item-four")
-                .AddClass("item-five", when: hasFive)
+                .AddClass("item-five", when: false)
                 .Build();
 
-//ClassToRender: "item-one item-three item-sub-three item-four"
+//ClassToRender: "item-one b-item-one b-item-three item-four"
 ```
 
 ### AddClass(CssBuilder builder, Func<bool> when = null)
