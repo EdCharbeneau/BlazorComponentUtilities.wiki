@@ -21,3 +21,13 @@ Usage: attribute=null causes the attribute to be excluded when rendered.
 ```csharp
 public static string NullIfEmpty(this string s)
 ```
+
+#### Examples
+
+See the following pages for examples with:
+
+* [CssBuilder.AddClassFromAttributes-Method][cssbuilder-addattributes]
+* [StyleBuilder.AddStyleFromAttributes-Method][stylebuilder-addattributes]
+
+[cssbuilder-addattributes]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder.AddClassFromAttributes-Method
+[stylebuilder-addattributes]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder.AddStyleFromAttributes-Method
