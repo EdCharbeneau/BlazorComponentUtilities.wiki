@@ -1,4 +1,4 @@
-# BlazorComponentUtilities
+# Docs Index
 * [Home][home]
 * [Getting Started][start]
 * [CssBuilder (Struct)][cssbuilder-ctor]
