@@ -1,4 +1,11 @@
 ### AddClass(string value)
+
+Adds a CSS Class to the builder with space separator.
+
+```csharp
+public CssBuilder AddClass(string value)
+```
+
 #### Example
 
 ```csharp
@@ -10,6 +17,13 @@ var ClassToRender = new CssBuilder("item-one")
 ```
 
 ### AddClass(string value, bool when = true)
+
+Adds a conditional CSS Class to the builder with space separator.
+
+```csharp
+public CssBuilder AddClass(string value, bool when = true)
+```
+
 #### Example
 
 ```csharp
@@ -23,6 +37,8 @@ var ClassToRender = CssBuilder.Default("item-one")
 ```
 
 ### AddClass(string value, Func&lt;bool&gt; when = null)
+
+
 #### Example
 
 ```csharp
@@ -37,6 +53,13 @@ var ClassToRender = CssBuilder.Default("item-one")
 ```
 
 ### AddClass(Func&lt;string&gt; value, bool when = true)
+
+Adds a conditional CSS Class to the builder with space separator.
+
+```csharp
+public CssBuilder AddClass(Func<string> value, bool when = true)
+```
+
 #### Example
 
 Using a `Func<string>` as a parameter ensures that the method is called only when a condition is met. This allows CssBuilder to easily chain something as complex as a dictionary lookup and ToString method call without throwing a key not found exception.
@@ -51,6 +74,13 @@ var ClassToRender = CssBuilder.Default("item-one")
 ```
 
 ### AddClass(Func&lt;string&gt; value, Func&lt;bool&gt; when = null)
+
+Adds a conditional CSS Class to the builder with space separator.
+
+```csharp
+public CssBuilder AddClass(Func<string> value, Func<bool> when = null)
+```
+
 #### Example
 
 ```csharp
@@ -59,6 +89,11 @@ var ClassToRender = CssBuilder.Default("item-one")
 
 ### AddClass(CssBuilder builder, bool when = true)
 
+Adds a conditional nested CssBuilder to the builder with space separator.
+
+```csharp
+public CssBuilder AddClass(CssBuilder builder, bool when = true)
+```
 #### Example
 
 The CssBuilder can also accept other CssBuilder structs as parameters. This is helpful for scenarios where an entire tree of values needs to be conditional.
@@ -78,6 +113,13 @@ var ClassToRender = new CssBuilder("item-one")
 ```
 
 ### AddClass(CssBuilder builder, Func&lt;bool&gt; when = null)
+
+Adds a conditional nested CssBuilder to the builder with space separator.
+
+```csharp
+public CssBuilder AddClass(CssBuilder builder, Func<bool> when = null)
+```
+
 #### Example
 ```csharp
 // contribute?
