@@ -1,9 +1,9 @@
-# My menu
+# BlazorComponentUtilities
 * [Home][home]
 * [Getting Started][start]
 * [CssBuilder (Struct)][cssbuilder-ctor]
   * [CssBuilder.AddValue Method][cssbuilder-addvalue]
-  * [Cssbuilder.AddClass Method][cssbuilder-addclass]
+  * [CssBuilder.AddClass Method][cssbuilder-addclass]
 
 [home]: https://github.com/EdCharbeneau/CssBuilder/wiki
 [start]: https://github.com/EdCharbeneau/CssBuilder/wiki/Getting-started#getting-setup
