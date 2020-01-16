@@ -1,14 +1,14 @@
 # Docs Index
 * [Home][home]
 * [Getting Started][start]
-* [CssBuilder (Struct)][cssbuilder-ctor]
-  * [CssBuilder.AddClass Method][cssbuilder-addclass]
-  * [CssBuilder.AddAttributes Method][cssbuilder-addattributes]
-  * [CssBuilder.AddValue Method][cssbuilder-addvalue]
-* [StyleBuilder (Struct)][stylebuilder-ctor]
-  * [StyleBuilder.AddClass Method][stylebuilder-addstyle]
-  * [StyleBuilder.AddAttributes Method][stylebuilder-addattributes]
-  * [StyleBuilder.AddValue Method][stylebuilder-addvalue]
+* [CssBuilder Struct][cssbuilder-ctor]
+  * [AddClass Method][cssbuilder-addclass]
+  * [AddClassFromAttributes Method][cssbuilder-addattributes]
+  * [AddValue Method][cssbuilder-addvalue]
+* [StyleBuilder Struct][stylebuilder-ctor]
+  * [AddClass Method][stylebuilder-addstyle]
+  * [AddStyleFromAttributes Method][stylebuilder-addattributes]
+  * [AddValue Method][stylebuilder-addvalue]
 * [BuilderExtensions][extensions]
 
 [home]: https://github.com/EdCharbeneau/CssBuilder/wiki
