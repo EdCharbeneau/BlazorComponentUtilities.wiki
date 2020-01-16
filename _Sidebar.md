@@ -19,4 +19,4 @@
 [stylebuilder-ctor]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder-Struct
 [stylebuilder-addvalue]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder.AddValue-Method
 [stylebuilder-addstyle]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder.AddStyle-Method
-[stylebuilder-addattributes]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder.AddAttributes-Method
+[stylebuilder-addattributes]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder.AddStyleFromAttributes-Method
