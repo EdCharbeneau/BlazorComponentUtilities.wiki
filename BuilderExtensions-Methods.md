@@ -29,5 +29,5 @@ See the following pages for examples with:
 * [CssBuilder.AddClassFromAttributes-Method][cssbuilder-addattributes]
 * [StyleBuilder.AddStyleFromAttributes-Method][stylebuilder-addattributes]
 
-[cssbuilder-addattributes]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder.AddClassFromAttributes-Method
-[stylebuilder-addattributes]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder.AddStyleFromAttributes-Method
+[cssbuilder-addattributes]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder.AddClassFromAttributes-Method#example-removing-unused-attributes
+[stylebuilder-addattributes]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder.AddStyleFromAttributes-Method#example-removing-unused-attributes
