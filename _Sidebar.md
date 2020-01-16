@@ -7,7 +7,7 @@
 
 [home]: https://github.com/EdCharbeneau/CssBuilder/wiki
 [start]: https://github.com/EdCharbeneau/CssBuilder/wiki/Getting-started#getting-setup
-[cssbuilder-ctor]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder-(Struct)
+[cssbuilder-ctor]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder-Struct
 [cssbuilder-addvalue]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder.AddValue-Method
 [cssbuilder-addclass]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder.AddClass-Method
 
