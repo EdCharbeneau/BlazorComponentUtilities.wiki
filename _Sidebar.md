@@ -6,7 +6,7 @@
   * [CssBuilder.AddAttributes Method][cssbuilder-addattributes]
   * [CssBuilder.AddValue Method][cssbuilder-addvalue]
 * [StyleBuilder (Struct)][stylebuilder-ctor]
-  * [StyleBuilder.AddClass Method][stylebuilder-addclass]
+  * [StyleBuilder.AddClass Method][stylebuilder-addstyle]
   * [StyleBuilder.AddAttributes Method][stylebuilder-addattributes]
   * [StyleBuilder.AddValue Method][stylebuilder-addvalue]
 
@@ -18,5 +18,5 @@
 [cssbuilder-addattributes]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder.AddAttributes-Method
 [stylebuilder-ctor]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder-Struct
 [stylebuilder-addvalue]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder.AddValue-Method
-[stylebuilder-addclass]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder.AddClass-Method
+[stylebuilder-addstyle]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder.AddStyle-Method
 [stylebuilder-addattributes]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder.AddAttributes-Method
