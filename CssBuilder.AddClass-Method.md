@@ -22,11 +22,11 @@ var ClassToRender = CssBuilder.Default("item-one")
 // ClassToRender: "item-one item-two item-four"
 ```
 
-### AddClass(string value, Func<bool> when = null)
+### AddClass(string value, Func&lt;bool&gt; when = null)
 #### Example
 
 ```csharp
-Func<bool> isRendered = () => false;
+Func&lt;bool&gt; isRendered = () => false;
 var ClassToRender = CssBuilder.Default("item-one")
                             .AddClass("item-two", when: true)
                             .AddClass("item-three", when: isRendered)
@@ -50,7 +50,7 @@ var ClassToRender = CssBuilder.Default("item-one")
 // ClassToRender: "item-one my-custom-class-1"
 ```
 
-### AddClass(Func<string> value, Func<bool> when = null)
+### AddClass(Func<string> value, Func&lt;bool&gt; when = null)
 #### Example
 
 ```csharp
@@ -77,7 +77,7 @@ var ClassToRender = new CssBuilder("item-one")
 //ClassToRender: "item-one b-item-one b-item-three item-four"
 ```
 
-### AddClass(CssBuilder builder, Func<bool> when = null)
+### AddClass(CssBuilder builder, Func&lt;bool&gt; when = null)
 #### Example
 ```csharp
 // contribute?
