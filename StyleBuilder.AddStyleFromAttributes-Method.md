@@ -49,7 +49,7 @@ Note: This method is only necessary when no default value is supplied. Ex: new S
 
 @code {
 
-    //string Style => StyleBuilder().Empty().AddClassFromAttributes(attributes).Build();
-    string Style => StyleBuilder().Empty().AddClassFromAttributes(attributes).NullIfEmpty();
+    //string Style => StyleBuilder().Empty().AddStyleFromAttributes(attributes).Build();
+    string Style => StyleBuilder().Empty().AddStyleFromAttributes(attributes).NullIfEmpty();
 }
 ```
