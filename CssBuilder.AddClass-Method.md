@@ -38,11 +38,14 @@ var ClassToRender = CssBuilder.Default("item-one")
 
 ### AddClass(string value, Func&lt;bool&gt; when = null)
 
+```csharp
+public CssBuilder AddClass(string value, Func<bool> when = null)
+```
 
 #### Example
 
 ```csharp
-Func&lt;bool&gt; isRendered = () => false;
+Func<bool> isRendered = () => false;
 var ClassToRender = CssBuilder.Default("item-one")
                             .AddClass("item-two", when: true)
                             .AddClass("item-three", when: isRendered)
