@@ -8,7 +8,6 @@
 * [StyleBuilder Struct][stylebuilder-ctor]
   * [AddStyle Method][stylebuilder-addstyle]
   * [AddStyleFromAttributes Method][stylebuilder-addattributes]
-  * [AddValue Method][stylebuilder-addvalue]
 * [BuilderExtensions][extensions]
 
 [home]: https://github.com/EdCharbeneau/CssBuilder/wiki
