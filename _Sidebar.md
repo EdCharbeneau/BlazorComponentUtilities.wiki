@@ -6,7 +6,7 @@
   * [AddClassFromAttributes Method][cssbuilder-addattributes]
   * [AddValue Method][cssbuilder-addvalue]
 * [StyleBuilder Struct][stylebuilder-ctor]
-  * [AddClass Method][stylebuilder-addstyle]
+  * [AddStyle Method][stylebuilder-addstyle]
   * [AddStyleFromAttributes Method][stylebuilder-addattributes]
   * [AddValue Method][stylebuilder-addvalue]
 * [BuilderExtensions][extensions]
