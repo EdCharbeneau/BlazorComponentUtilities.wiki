@@ -18,5 +18,5 @@ dotnet add package BlazorComponentUtilities
 Add the following to your *_Imports.razor*
 
 ```csharp
-@using BlazorPro.Spinkit
+@using BlazorComponentUtilities
 ```
