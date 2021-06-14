@@ -1,8 +1,8 @@
-# AddPrefix Method
+# SetPrefix(string value)
 
 Sets the prefix value to be appended to all classes added following the this statement. When SetPrefix is called it will overwrite any previous prefix set for this instance. Prefixes are not applied when using AddValue.
 
-```razor
+```csharp
 var result = CssBuilder
       .Default("MessageBar")
       // Prefixes are evaluated immediately (not lazily)
