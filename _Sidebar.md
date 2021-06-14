@@ -3,6 +3,7 @@
 * [Getting Started][start]
 * [CssBuilder Struct][cssbuilder-ctor]
   * [AddClass Method][cssbuilder-addclass]
+  * [SetPrefix Method][cssbuilder-setprefix]
   * [AddClassFromAttributes Method][cssbuilder-addattributes]
   * [AddValue Method][cssbuilder-addvalue]
 * [StyleBuilder Struct][stylebuilder-ctor]
