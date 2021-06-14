@@ -16,6 +16,7 @@
 [extensions]: https://github.com/EdCharbeneau/CssBuilder/wiki/BuilderExtensions-Methods
 [cssbuilder-ctor]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder-Struct
 [cssbuilder-addvalue]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder.AddValue-Method
+[cssbuilder-setprefix]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder.SetPrefix-Method
 [cssbuilder-addclass]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder.AddClass-Method
 [cssbuilder-addattributes]: https://github.com/EdCharbeneau/CssBuilder/wiki/CssBuilder.AddClassFromAttributes-Method
 [stylebuilder-ctor]: https://github.com/EdCharbeneau/CssBuilder/wiki/StyleBuilder-Struct
