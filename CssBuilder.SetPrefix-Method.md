@@ -9,12 +9,12 @@ var result = CssBuilder
 	  .AddClass("DontPrefixMe")
 	  .SetPrefix("MessageBar-")
       // MessageBar-* is added to the classes below
-      .AddClass($"info", true /*Type == MessageBarType.Info*/)
-      .AddClass($"error", /*Type == MessageBarType.Error*/ false)
-      .AddClass($"blocked", /* Type == MessageBarType.Blocked*/ false)
-      .AddClass($"severeWarning", /* Type == MessageBarType.SeverWarning */ false)
-      .AddClass($"warning", /* Type == MessageBarType.Warning */ false)
-      .AddClass($"success", /* Type == MessageBarType.Success */ false)
+      .AddClass($"info", Type == MessageBarType.Info /*true*/)
+      .AddClass($"error", Type == MessageBarType.Error /*false*/)
+      .AddClass($"blocked", Type == MessageBarType.Blocked /*false*/)
+      .AddClass($"severeWarning", Type == MessageBarType.SeverWarning /*false*/)
+      .AddClass($"warning", Type == MessageBarType.Warning /*false*/)
+      .AddClass($"success", Type == MessageBarType.Success /*false*/)
       // Clear the prefix so additional attributes aren't affected
       .SetPrefix(String.Empty) 
       .AddClassFromAttributes(attributes)
